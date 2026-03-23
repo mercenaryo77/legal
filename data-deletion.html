@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eliminación de Datos — Soporte Técnico Eduardo Fernández</title>
+<style>
+  :root {
+    --bg: #fafafa;
+    --card: #ffffff;
+    --text: #1a1a2e;
+    --muted: #5a5a7a;
+    --accent: #2563eb;
+    --accent-light: #eff6ff;
+    --border: #e2e8f0;
+    --radius: 8px;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+    font-size: 16px;
+  }
+  .header {
+    background: var(--card);
+    border-bottom: 1px solid var(--border);
+    padding: 24px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+  }
+  .header-inner {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+  .header h1 { font-size: 22px; font-weight: 700; }
+  .header p { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  .container { max-width: 800px; margin: 0 auto; padding: 40px 24px 80px; }
+  h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+    display: inline-block;
+  }
+  h2:first-of-type { margin-top: 10px; }
+  p { margin-bottom: 14px; }
+  ul { margin: 12px 0 16px 24px; list-style: none; }
+  ul li { position: relative; padding-left: 20px; margin-bottom: 8px; }
+  ul li::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 10px;
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--accent);
+  }
+  strong { color: var(--text); }
+  .info-box {
+    background: var(--accent-light);
+    border-left: 3px solid var(--accent);
+    padding: 16px 20px;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    margin: 20px 0;
+  }
+  .info-box p { margin-bottom: 6px; }
+  .info-box p:last-child { margin-bottom: 0; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .steps {
+    margin: 24px 0;
+    counter-reset: steps;
+  }
+  .step {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+    align-items: flex-start;
+  }
+  .step-num {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    background: var(--accent);
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  .step-content {
+    flex: 1;
+    padding-top: 6px;
+  }
+  .warning-box {
+    background: #fff7ed;
+    border-left: 3px solid #f59e0b;
+    padding: 16px 20px;
+    border-radius: 0 var(--radius) var(--radius) 0;
+    margin: 20px 0;
+  }
+  .warning-box p { margin-bottom: 0; }
+  .footer {
+    text-align: center;
+    padding: 40px 24px;
+    color: var(--muted);
+    font-size: 13px;
+    border-top: 1px solid var(--border);
+    margin-top: 40px;
+  }
+  @media (max-width: 600px) {
+    .container { padding: 24px 16px 60px; }
+    h2 { font-size: 18px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-inner">
+    <h1>Solicitud de Eliminación de Datos</h1>
+    <p>Conforme al RGPD (UE) 2016/679 y la LOPDGDD</p>
+  </div>
+</div>
+
+<div class="container">
+
+  <h2>Derecho de supresión</h2>
+  <p>De conformidad con el artículo 17 del Reglamento (UE) 2016/679 (RGPD), usted tiene derecho a solicitar la eliminación de los datos personales que hayamos recogido en relación con su uso de nuestros servicios de soporte técnico y nuestra página de Facebook.</p>
+
+  <h2>¿Qué datos eliminamos?</h2>
+  <p>Al recibir su solicitud de eliminación, procederemos a suprimir los siguientes datos:</p>
+  <ul>
+    <li>Nombre, correo electrónico y número de teléfono almacenados en nuestros sistemas.</li>
+    <li>Historial de conversaciones de WhatsApp Business y Facebook Messenger almacenados en nuestros registros.</li>
+    <li>Datos recogidos a través de formularios de contacto de Facebook.</li>
+    <li>Cualquier otra información personal almacenada en nuestros sistemas de gestión.</li>
+  </ul>
+
+  <div class="warning-box">
+    <p><strong>Nota:</strong> Determinados datos podrán conservarse durante el plazo legalmente establecido para el cumplimiento de obligaciones fiscales y contables (hasta 5 años), así como para la atención de posibles reclamaciones. Transcurridos dichos plazos, serán suprimidos definitivamente.</p>
+  </div>
+
+  <h2>¿Cómo solicitar la eliminación?</h2>
+
+  <div class="steps">
+    <div class="step">
+      <div class="step-num">1</div>
+      <div class="step-content">
+        <p>Envíe un correo electrónico a <strong>TU_EMAIL_AQUI@ejemplo.com</strong> con el asunto <strong>"Solicitud de eliminación de datos"</strong>.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">2</div>
+      <div class="step-content">
+        <p>En el cuerpo del mensaje, indique su nombre completo y cualquier dato identificativo que nos ayude a localizar su información (correo electrónico utilizado, número de teléfono, etc.).</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">3</div>
+      <div class="step-content">
+        <p>Adjunte una copia de su DNI o documento identificativo equivalente para verificar su identidad.</p>
+      </div>
+    </div>
+    <div class="step">
+      <div class="step-num">4</div>
+      <div class="step-content">
+        <p>Recibirá una confirmación de recepción y procederemos a la eliminación en un plazo máximo de <strong>30 días naturales</strong>.</p>
+      </div>
+    </div>
+  </div>
+
+  <h2>Eliminación de datos en Facebook</h2>
+  <p>Además de solicitar la eliminación a través de nosotros, puede gestionar directamente sus datos en la plataforma de Meta:</p>
+  <ul>
+    <li>Para eliminar la información que Facebook ha recogido sobre su actividad fuera de Facebook (incluido Meta Pixel), visite: <a href="https://www.facebook.com/off_facebook_activity" target="_blank">Actividad fuera de Facebook</a>.</li>
+    <li>Para gestionar sus preferencias de anuncios: <a href="https://www.facebook.com/adpreferences" target="_blank">Preferencias de anuncios</a>.</li>
+    <li>Para ver y gestionar las aplicaciones y sitios web conectados a su cuenta de Facebook: <a href="https://www.facebook.com/settings?tab=applications" target="_blank">Configuración de aplicaciones</a>.</li>
+  </ul>
+
+  <h2>Contacto</h2>
+  <div class="info-box">
+    <p><strong>Responsable:</strong> Eduardo Fernández García</p>
+    <p><strong>Correo electrónico:</strong> TU_EMAIL_AQUI@ejemplo.com</p>
+    <p><strong>Domicilio:</strong> C/ Bachiller Hernando Alonso, nº 15, 45600 Talavera de la Reina (Toledo)</p>
+  </div>
+  <p>Si considera que el tratamiento de sus datos no se ajusta a la normativa, puede presentar reclamación ante la <a href="https://www.aepd.es" target="_blank">Agencia Española de Protección de Datos (AEPD)</a>.</p>
+
+</div>
+
+<div class="footer">
+  <p>© 2026 Eduardo Fernández García — Soporte Técnico</p>
+  <p><a href="privacy-policy.html">Política de Privacidad</a> · <a href="terms-of-service.html">Condiciones del Servicio</a></p>
+</div>
+
+</body>
+</html>
